@@ -1,13 +1,10 @@
-import Navbar from "../components/Navbar"
-import Navbar2 from "../components/Navbar2"
+
 import Button from "../components/ui/Button"
 import '../index.css'
 export default function VideoConsulation() {
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Navbar />
-      <Navbar2 />
-
+    <div className="min-h-screen bg-gray-200">
+     
       <div className="max-w-7xl mx-auto px-4 py-16">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
